@@ -27,3 +27,5 @@ Users input cabin features:
 The system outputs a predicted price.
 
 Example:
+Input: [74, 5, 10, 2, 100]
+Output: ~230000 €
